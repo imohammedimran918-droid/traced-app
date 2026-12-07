@@ -57,4 +57,4 @@ Reviewed prompts, responses, latency, and token usage through the LangSmith dash
 - One expanded trace screenshot.
 
 ## Author
-AI Developer | Week 2 - Day 3 Assignment
+AI Developer
